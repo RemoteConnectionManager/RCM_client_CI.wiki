@@ -5,7 +5,8 @@
 * download virtio-win iso drivers (https://docs.fedoraproject.org/quick-docs/en-US/creating-windows-virtual-machines-using-virtio-drivers.html)
 * mount the iso in the VM as cdrom
 * copy the files in C:\Users\IEUser\virtiodrivers
-* convert to QCow2 using qemu-img convert (qemu-img convert -f vmdk -O qcow2 image.vmdk image.qcow2)
+* convert to QCow2 using qemu-img convert
+    qemu-img convert -f vmdk -O qcow2 image.vmdk image.qcow2
 * upload to Openstack (openstack image create --disk-format qcow2 --file win7_32.qcow2 win7_32)
 * set the hardware disk bus to ide (openstack image set --property hw_disk_bus='ide' i)
 * install manually the drivers (baloon and ethernet)
