@@ -6,4 +6,4 @@
 * mount the iso in the VM as cdrom
 * copy the files in C:\Users\IEUser\virtiodrivers
 * convert to QCow2 using qemu-img convert (qemu-img convert -f vmdk -O qcow2 image.vmdk image.qcow2)
-* upload to Openstack and install manually the drivers (baloon and ethernet)
+* upload to Openstack (openstack image create --disk-format qcow2 image.qcow2) and install manually the drivers (baloon and ethernet)
