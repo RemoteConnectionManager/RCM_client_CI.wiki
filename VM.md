@@ -7,11 +7,11 @@
 * copy the files in C:\Users\IEUser\virtiodrivers
 * convert to QCow2 using qemu-img convert
 
-    qemu-img convert -f vmdk -O qcow2 image.vmdk image.qcow2
+        qemu-img convert -f vmdk -O qcow2 image.vmdk image.qcow2
 
 * upload to Openstack 
 
-    openstack image create --disk-format qcow2 --file win7_32.qcow2 win7_32
+       openstack image create --disk-format qcow2 --file win7_32.qcow2 win7_32
 
 * set the hardware disk bus to ide 
 
