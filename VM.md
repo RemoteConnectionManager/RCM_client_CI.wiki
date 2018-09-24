@@ -1,5 +1,6 @@
 **QCow2 Windows VM + VirtIO for Openstack**
 
+* download the virtualbox win7 VM (https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
 * download virtio-win iso drivers (https://docs.fedoraproject.org/quick-docs/en-US/creating-windows-virtual-machines-using-virtio-drivers.html)
 * mount the iso in the VM as cdrom
 * copy the files in C:\Users\<User>
