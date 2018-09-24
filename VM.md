@@ -13,7 +13,7 @@
 
        openstack image create --disk-format qcow2 --file win7_32.qcow2 win7_32
 
-* set the hardware disk bus to ide 
+* set the hardware disk bus to ide (Don't reboot the machine)
 
         openstack image set --property hw_disk_bus='ide' win7_32
 
