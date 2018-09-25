@@ -1,4 +1,4 @@
-**Win32 Machines
+**Win32 Machines**
 
 * python has to be installed and in the path
 * ssh public key added in .ssh/authorized_keys (use echo in windows sh to copy the key)
