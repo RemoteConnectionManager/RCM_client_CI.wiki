@@ -1,3 +1,9 @@
+** Win32 Machines
+
+* python has to be installed and in the path
+* ssh public key added in .ssh/authorized_keys (use echo in windows sh to copy the key)
+
+
 **How to get a QCow2 Windows VM + VirtIO for Openstack from a Official Vagrant Win32 Microsoft VM**
 
 * download the vagrant win7-32 VM (https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
