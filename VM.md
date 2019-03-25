@@ -24,3 +24,10 @@
         openstack image set --property hw_disk_bus='ide' win7_32
 
 * install manually the drivers (baloon and ethernet)
+
+**How to rearm the Win image when the temporary licens expires ( 3 months )**
+
+* On a sysadmin command prompt ( from vagrant you should already be sysadm )
+
+        slmgr -rearm 
+
